@@ -32,6 +32,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
   const pathname = usePathname();
   const page = pathname === "/about" ? "about" : "work";
   const [ready, setReady] = useState(false);
+  const [loadingProgress, setLoadingProgress] = useState(0);
 
   useLayoutEffect(() => {
     let active = true;
@@ -61,12 +62,19 @@ export function SiteShell({ children }: { children: ReactNode }) {
         });
       }
     });
+    let loaded = 0;
+    const total = urls.size;
+    const markLoaded = () => {
+      loaded += 1;
+      setLoadingProgress(Math.round((loaded / Math.max(total, 1)) * 100));
+    };
     const preload = [...urls].map(src => new Promise<void>(resolve => {
       const image = new Image();
-      image.onload = () => resolve();
-      image.onerror = () => resolve();
+      image.onload = () => { markLoaded(); resolve(); };
+      image.onerror = () => { markLoaded(); resolve(); };
       image.src = src;
     }));
+    if (!total) setLoadingProgress(100);
 
     void Promise.allSettled([
       document.fonts.ready,
@@ -114,6 +122,9 @@ export function SiteShell({ children }: { children: ReactNode }) {
       <SiteNavigation page={page} onPageNavigate={navigate} />
     </header>
     {children}
-    {!ready && <div className="site-loader" role="status"><span className="sr-only">Loading portfolio</span></div>}
+    {!ready && <div className="site-loader" role="status" aria-live="polite">
+      <span className="site-loader-counter">{String(loadingProgress).padStart(2, "0")}%</span>
+      <span className="sr-only">Loading portfolio, {loadingProgress}%</span>
+    </div>}
   </PageExit.Provider></SiteReady.Provider>;
 }
