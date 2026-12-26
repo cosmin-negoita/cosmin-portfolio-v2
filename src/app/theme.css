@@ -1,0 +1,29 @@
+:root {
+  /* Edit these colors to try a different palette. */
+  --light: #ffffff;
+  --dark: #010A15;
+  --accent: #A5D09C;
+  --body-copy-opacity: 75%;
+  --inactive-project-title-opacity: 15%;
+
+  /* About spacing. The section and copy gaps scale with the viewport. */
+  --about-section-gap: max(48px, calc(100 * var(--layout-unit)));
+  --about-copy-gap: max(16px, calc(30 * var(--layout-unit)));
+  --about-photo-gap: 20px;
+  --about-photo-grid-spacing: 100px;
+
+  /* About spacing on mobile. */
+  --mobile-about-section-gap: 50px;
+  --mobile-about-nav-to-portrait: 50px;
+  --mobile-about-portrait-to-heading: 50px;
+  --mobile-about-intro-to-principles: 50px;
+   --about-principle-divider-gap: max(20px, calc(30 * var(--layout-unit)));
+
+  /* Project text spacing on mobile. */
+  --mobile-project-nav-to-title: 50px;
+  --mobile-project-title-to-description: 14px;
+  --mobile-project-description-to-thumbnail: 50px;
+  --mobile-project-thumbnail-to-copy: 50px;
+  --mobile-project-copy-to-next-thumbnail: 50px;
+  --mobile-project-section-copy-gap: 20px;
+}

@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 2147260144">
+<mask id="stroke0_0_9" fill="white">
+<path d="M0 0H30L40 10V40H10L0 30V0Z"/>
+</mask>
+<path id="Rectangle 2147269416" d="M0 0H30L40 10V40H10L0 30V0Z" stroke-width="2" stroke="white" mask="url(#stroke0_0_9)"/>
+<g id="x">
+<path id="Vector" d="M24.2175 13.2693H26.4665L21.5531 18.8849L27.3333 26.5266H22.8075L19.2627 21.892L15.2066 26.5266H12.9563L18.2116 20.52L12.6667 13.2693H17.3074L20.5116 17.5055L24.2175 13.2693ZM23.4282 25.1805H24.6744L16.6303 14.5447H15.293L23.4282 25.1805Z" fill="white"/>
+</g>
+</g>
+</svg>
