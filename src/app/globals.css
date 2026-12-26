@@ -152,7 +152,7 @@ body:has(.detail[open]) [data-site-header] .logo { visibility: hidden; }
     inset: 0;
     z-index: 100;
     background: #000;
-    animation: site-loader-fallback 0s 8s forwards;
+    animation: site-loader-fallback 0s 15s forwards;
     touch-action: none;
   }
 }

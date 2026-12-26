@@ -5,6 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 import gsap from "gsap";
 import { Logo } from "./Sections";
 import { SiteNavigation } from "./SiteNavigation";
+import { carouselItems } from "../data/portfolio";
 
 const PageExit = createContext<RefObject<(() => void) | null> | null>(null);
 const SiteReady = createContext(true);
@@ -34,7 +35,9 @@ export function SiteShell({ children }: { children: ReactNode }) {
 
   useLayoutEffect(() => {
     let active = true;
-    const timer = window.setTimeout(finish, 4000);
+    // Keep the first view covered until the carousel artwork has actually been
+    // fetched and decoded, rather than revealing cards that are still loading.
+    const timer = window.setTimeout(finish, 12000);
 
     function finish() {
       if (!active) return;
@@ -49,7 +52,27 @@ export function SiteShell({ children }: { children: ReactNode }) {
       return bounds.bottom > 0 && bounds.right > 0 &&
         bounds.top < window.innerHeight && bounds.left < window.innerWidth;
     });
-    void Promise.allSettled([document.fonts.ready, ...visibleImages.map(image => image.decode())]).then(finish);
+    const urls = new Set<string>();
+    carouselItems.forEach(item => {
+      if (item.thumbnail) urls.add(item.thumbnail);
+      if ("sections" in item && item.sections) {
+        item.sections.forEach(section => {
+          if (section.thumbnail) urls.add(section.thumbnail);
+        });
+      }
+    });
+    const preload = [...urls].map(src => new Promise<void>(resolve => {
+      const image = new Image();
+      image.onload = () => resolve();
+      image.onerror = () => resolve();
+      image.src = src;
+    }));
+
+    void Promise.allSettled([
+      document.fonts.ready,
+      ...visibleImages.map(image => image.decode().catch(() => undefined)),
+      ...preload,
+    ]).then(finish);
 
     return () => {
       active = false;
