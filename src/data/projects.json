@@ -46,32 +46,32 @@
     "slug": "aramis",
     "thumbnail": "/design/projects/Aramis.png",
     "sections": [
-  {
-    "title": "Intro",
-    "content": "The opening screen sets a cinematic tone, with a large uppercase headline over a full-bleed drone image. Below, three system categories are laid out as a clean editorial list, each paired with a small aerial thumbnail.",
-    "thumbnail": "/design/projects/Aramis.png"
-  },
-  {
-    "title": "Vehicles",
-    "content": "A wide field scene introduces the product lineup, followed by the AVN-X aerial system and the RVR-9 ground vehicle. Each gets a staggered image-and-specs layout, with key stats set in light, technical type.",
-    "thumbnail": "/design/projects/Aramis-1.png"
-  },
-  {
-    "title": "Control",
-    "content": "A dashboard mockup shows the software side of the platform, framed in a darker panel. Below it, three minimal line diagrams explain perception, autonomy and connectivity.",
-    "thumbnail": "/design/projects/Aramis-2.png"
-  },
-  {
-    "title": "Engineering",
-    "content": "Real-world deployment imagery leads into a close-up of the onboard hardware. The circuit board floats on a dark backdrop with thin callout lines, which gives it a precise, product-shot feel.",
-    "thumbnail": "/design/projects/Aramis-3.png"
-  },
-  {
-    "title": "Insights & Footer",
-    "content": "A three-column journal section uses moody, atmospheric imagery to match the brand. The footer ends on an oversized Aramis wordmark that bleeds off the edge of the page.",
-    "thumbnail": "/design/projects/Aramis-4.png"
-  }
-],
+      {
+        "title": "Intro",
+        "content": "The opening screen sets a cinematic tone, with a large uppercase headline over a full-bleed drone image. Below, three system categories are laid out as a clean editorial list, each paired with a small aerial thumbnail.",
+        "thumbnail": "/design/projects/Aramis.png"
+      },
+      {
+        "title": "Vehicles",
+        "content": "A wide field scene introduces the product lineup, followed by the AVN-X aerial system and the RVR-9 ground vehicle. Each gets a staggered image-and-specs layout, with key stats set in light, technical type.",
+        "thumbnail": "/design/projects/Aramis-1.png"
+      },
+      {
+        "title": "Control",
+        "content": "A dashboard mockup shows the software side of the platform, framed in a darker panel. Below it, three minimal line diagrams explain perception, autonomy and connectivity.",
+        "thumbnail": "/design/projects/Aramis-2.png"
+      },
+      {
+        "title": "Engineering",
+        "content": "Real-world deployment imagery leads into a close-up of the onboard hardware. The circuit board floats on a dark backdrop with thin callout lines, which gives it a precise, product-shot feel.",
+        "thumbnail": "/design/projects/Aramis-3.png"
+      },
+      {
+        "title": "Insights & Footer",
+        "content": "A three-column journal section uses moody, atmospheric imagery to match the brand. The footer ends on an oversized Aramis wordmark that bleeds off the edge of the page.",
+        "thumbnail": "/design/projects/Aramis-4.png"
+      }
+    ],
     "color": "#bfb9ac",
     "description": "Aramis is a website concept for a company that builds autonomous aerial and ground vehicles."
   },
@@ -80,37 +80,37 @@
     "slug": "videa",
     "thumbnail": "/design/projects/Videa.png",
     "sections": [
-  {
-    "title": "Intro",
-    "content": "A bold, centered headline with inline social icons introduces the product. Underneath, a row of example videos sits right below the fold, so visitors see real output straight away.",
-    "thumbnail": "/design/projects/Videa.png"
-  },
-  {
-    "title": "Problem & Solution",
-    "content": "Two illustrated cards name the struggles creators face, followed by a bento grid of features. Each card has a hand-drawn line illustration with small coral accents.",
-    "thumbnail": "/design/projects/Videa-1.png"
-  },
-  {
-    "title": "Illustration Detail",
-    "content": "A close-up of the illustration style, with loose black linework, simple shapes and a touch of color. The drawings give the brand a human, playful personality.",
-    "thumbnail": "/design/projects/Videa-2.png"
-  },
-  {
-    "title": "Feature Cards",
-    "content": "A closer look at the feature grid, where each card explains one capability through a small diagram-like drawing. Generous padding and soft grey backgrounds keep it clean.",
-    "thumbnail": "/design/projects/Videa-3.png"
-  },
-  {
-    "title": "Process & Pricing",
-    "content": "A pink gradient banner with floating icons leads into a four-step explanation of how it works. Clear pricing cards follow, with the recommended plan highlighted.",
-    "thumbnail": "/design/projects/Videa-4.png"
-  },
-  {
-    "title": "Pricing & FAQ",
-    "content": "The pricing section flows into a final call to action. A dark FAQ block and a minimal footer close the page with strong contrast.",
-    "thumbnail": "/design/projects/Videa-5.png"
-  }
-],
+      {
+        "title": "Intro",
+        "content": "A bold, centered headline with inline social icons introduces the product. Underneath, a row of example videos sits right below the fold, so visitors see real output straight away.",
+        "thumbnail": "/design/projects/Videa.png"
+      },
+      {
+        "title": "Problem & Solution",
+        "content": "Two illustrated cards name the struggles creators face, followed by a bento grid of features. Each card has a hand-drawn line illustration with small coral accents.",
+        "thumbnail": "/design/projects/Videa-1.png"
+      },
+      {
+        "title": "Illustration Detail",
+        "content": "A close-up of the illustration style, with loose black linework, simple shapes and a touch of color. The drawings give the brand a human, playful personality.",
+        "thumbnail": "/design/projects/Videa-2.png"
+      },
+      {
+        "title": "Feature Cards",
+        "content": "A closer look at the feature grid, where each card explains one capability through a small diagram-like drawing. Generous padding and soft grey backgrounds keep it clean.",
+        "thumbnail": "/design/projects/Videa-3.png"
+      },
+      {
+        "title": "Process & Pricing",
+        "content": "A pink gradient banner with floating icons leads into a four-step explanation of how it works. Clear pricing cards follow, with the recommended plan highlighted.",
+        "thumbnail": "/design/projects/Videa-4.png"
+      },
+      {
+        "title": "Pricing & FAQ",
+        "content": "The pricing section flows into a final call to action. A dark FAQ block and a minimal footer close the page with strong contrast.",
+        "thumbnail": "/design/projects/Videa-5.png"
+      }
+    ],
     "color": "#bfb9ac",
     "description": "An AI tool that makes faceless videos for social channels."
   },
@@ -119,37 +119,37 @@
     "slug": "scrnai",
     "thumbnail": "/design/projects/Scrnai.png",
     "sections": [
-  {
-    "title": "Intro",
-    "content": "A centered headline and a gradient call to action sit above a layered dashboard preview. Floating email and file cards then illustrate the problem of an overflowing inbox.",
-    "thumbnail": "/design/projects/Scrnai.png"
-  },
-  {
-    "title": "Features & Process",
-    "content": "Alternating text and product screenshots show how applications, postings and AI screening work. A three-step section on a white card explains the flow from job description to candidate report.",
-    "thumbnail": "/design/projects/Scrnai-1.png"
-  },
-  {
-    "title": "Posting Overview",
-    "content": "A close-up of a single job posting, with key stats, team members and a ranked list of applicants. Colored score rings make the strongest candidates easy to spot.",
-    "thumbnail": "/design/projects/Scrnai-2.png"
-  },
-  {
-    "title": "Candidate View",
-    "content": "Each application opens in a focused panel with the candidate's screening video front and center. Below it, the AI's evaluation of the resume and each answer is broken into scored sections.",
-    "thumbnail": "/design/projects/Scrnai-3.png"
-  },
-  {
-  "title": "Create Posting",
-  "content": "A simple side panel for setting up a new job posting, with fields for the description, the welcome message and resume requirements. Screening questions can be written by hand or generated with AI, and each one can have a video attached.",
-  "thumbnail": "/design/projects/Scrnai-4.png"
-},
-  {
-    "title": "Postings List",
-    "content": "All open roles in one simple list, each tagged with its number of high-scoring candidates and its latest activity. Plenty of white space keeps a long list easy to scan.",
-    "thumbnail": "/design/projects/Scrnai-5.png"
-  }
-],
+      {
+        "title": "Intro",
+        "content": "A centered headline and a gradient call to action sit above a layered dashboard preview. Floating email and file cards then illustrate the problem of an overflowing inbox.",
+        "thumbnail": "/design/projects/Scrnai.png"
+      },
+      {
+        "title": "Features & Process",
+        "content": "Alternating text and product screenshots show how applications, postings and AI screening work. A three-step section on a white card explains the flow from job description to candidate report.",
+        "thumbnail": "/design/projects/Scrnai-1.png"
+      },
+      {
+        "title": "Posting Overview",
+        "content": "A close-up of a single job posting, with key stats, team members and a ranked list of applicants. Colored score rings make the strongest candidates easy to spot.",
+        "thumbnail": "/design/projects/Scrnai-2.png"
+      },
+      {
+        "title": "Candidate View",
+        "content": "Each application opens in a focused panel with the candidate's screening video front and center. Below it, the AI's evaluation of the resume and each answer is broken into scored sections.",
+        "thumbnail": "/design/projects/Scrnai-3.png"
+      },
+      {
+        "title": "Create Posting",
+        "content": "A simple side panel for setting up a new job posting, with fields for the description, the welcome message and resume requirements. Screening questions can be written by hand or generated with AI, and each one can have a video attached.",
+        "thumbnail": "/design/projects/Scrnai-4.png"
+      },
+      {
+        "title": "Postings List",
+        "content": "All open roles in one simple list, each tagged with its number of high-scoring candidates and its latest activity. Plenty of white space keeps a long list easy to scan.",
+        "thumbnail": "/design/projects/Scrnai-5.png"
+      }
+    ],
     "color": "#bfb9ac",
     "description": "Scrn.ai is a hiring platform where AI screens job applicants and highlights the strongest candidates."
   },
@@ -166,37 +166,37 @@
     "slug": "anonui",
     "thumbnail": "/design/projects/AnonimUI.png",
     "sections": [
-  {
-    "title": "Intro",
-    "content": "A first look at the kit's visual language, with deep charcoal surfaces, subtle depth and violet highlights that guide the eye. Every element feels soft and consistent, so the pieces work together right away.",
-    "thumbnail": "/design/projects/AnonimUI.png"
-  },
-  {
-    "title": "Components",
-    "content": "A wide range of building blocks shares the same rounded shapes, gentle shadows and clear type hierarchy. The restrained palette lets content stand out, while the accent color marks what matters.",
-    "thumbnail": "/design/projects/AnonimUI-1.png"
-  },
-  {
-    "title": "Dashboards",
-    "content": "Components combine into dense, data-rich layouts that still feel calm and organized. Charts and cards share one visual rhythm, so even busy screens stay easy to read.",
-    "thumbnail": "/design/projects/AnonimUI-2.png"
-  },
-  {
-    "title": "Web Layouts",
-    "content": "A full web example shows the kit scaling up to complete products. Bold violet blocks add energy to the dark base and create clear focal points on larger screens.",
-    "thumbnail": "/design/projects/AnonimUI-3.png"
-  },
-  {
-    "title": "Mobile",
-    "content": "The same visual language adapts naturally to smaller screens. Generous spacing and large, rounded controls keep things comfortable on touch devices.",
-    "thumbnail": "/design/projects/AnonimUI-4.png"
-  },
-  {
-    "title": "Data & Tables",
-    "content": "Structured, information-heavy screens show how flexible the kit is. Clean rows, muted dividers and small color cues keep large amounts of data clear and scannable.",
-    "thumbnail": "/design/projects/AnonimUI-5.png"
-  }
-],
+      {
+        "title": "Intro",
+        "content": "A first look at the kit's visual language, with deep charcoal surfaces, subtle depth and violet highlights that guide the eye. Every element feels soft and consistent, so the pieces work together right away.",
+        "thumbnail": "/design/projects/AnonimUI.png"
+      },
+      {
+        "title": "Components",
+        "content": "A wide range of building blocks shares the same rounded shapes, gentle shadows and clear type hierarchy. The restrained palette lets content stand out, while the accent color marks what matters.",
+        "thumbnail": "/design/projects/AnonimUI-1.png"
+      },
+      {
+        "title": "Dashboards",
+        "content": "Components combine into dense, data-rich layouts that still feel calm and organized. Charts and cards share one visual rhythm, so even busy screens stay easy to read.",
+        "thumbnail": "/design/projects/AnonimUI-2.png"
+      },
+      {
+        "title": "Web Layouts",
+        "content": "A full web example shows the kit scaling up to complete products. Bold violet blocks add energy to the dark base and create clear focal points on larger screens.",
+        "thumbnail": "/design/projects/AnonimUI-3.png"
+      },
+      {
+        "title": "Mobile",
+        "content": "The same visual language adapts naturally to smaller screens. Generous spacing and large, rounded controls keep things comfortable on touch devices.",
+        "thumbnail": "/design/projects/AnonimUI-4.png"
+      },
+      {
+        "title": "Data & Tables",
+        "content": "Structured, information-heavy screens show how flexible the kit is. Clean rows, muted dividers and small color cues keep large amounts of data clear and scannable.",
+        "thumbnail": "/design/projects/AnonimUI-5.png"
+      }
+    ],
     "color": "#bfb9ac",
     "description": "AnonUI is a dark-mode UI kit for designing both web and mobile products. It uses soft, layered surfaces, rounded cards and a vivid violet accent, which gives interfaces a modern, slightly tactile feel and keeps them easy to read."
   },
@@ -221,42 +221,42 @@
     "slug": "recipeasy",
     "thumbnail": "/design/projects/Recipeasy.png",
     "sections": [
-  {
-    "title": "Intro",
-    "content": "Two key screens side by side give a quick feel for the app. Warm neutrals, rounded cards and appetizing food photography set a cozy, kitchen-friendly tone.",
-    "thumbnail": "/design/projects/Recipeasy.png"
-  },
-  {
-    "title": "Home",
-    "content": "A playful headline welcomes users back, followed by recommended recipes in a horizontal scroll. A glowing coral button leads straight into the main feature.",
-    "thumbnail": "/design/projects/Recipeasy-1.png"
-  },
-  {
-    "title": "Ingredients",
-    "content": "Bowls of fresh ingredients frame a simple question, which makes the input step feel tactile and fun. Users can speak or type what's in their kitchen.",
-    "thumbnail": "/design/projects/Recipeasy-2.png"
-  },
-  {
-    "title": "Results",
-    "content": "Matching recipes appear in a clean list, with a ruler-style slider for adjusting cooking time. Small tags and time labels make the list quick to scan.",
-    "thumbnail": "/design/projects/Recipeasy-3.png"
-  },
-  {
-    "title": "Browse",
-    "content": "A blush-toned header with search and filters sits above today's most popular dishes. The full recipe list continues below in a lighter, calmer layout.",
-    "thumbnail": "/design/projects/Recipeasy-4.png"
-  },
-  {
-    "title": "Recipe Detail",
-    "content": "A full-bleed photo leads into a rounded content sheet with a bold serif title. Ingredients and instructions sit in simple tabs, so the page stays easy to follow while cooking.",
-    "thumbnail": "/design/projects/Recipeasy-5.png"
-  },
-  {
-    "title": "Branding",
-    "content": "The app icon combines a serving cloche and a bookmark, finished in a warm coral gradient. Hand-drawn food doodles on the splash screen add a light, playful touch.",
-    "thumbnail": "/design/projects/Recipeasy-5-1.png"
-  }
-],
+      {
+        "title": "Intro",
+        "content": "Two key screens side by side give a quick feel for the app. Warm neutrals, rounded cards and appetizing food photography set a cozy, kitchen-friendly tone.",
+        "thumbnail": "/design/projects/Recipeasy.png"
+      },
+      {
+        "title": "Home",
+        "content": "A playful headline welcomes users back, followed by recommended recipes in a horizontal scroll. A glowing coral button leads straight into the main feature.",
+        "thumbnail": "/design/projects/Recipeasy-1.png"
+      },
+      {
+        "title": "Ingredients",
+        "content": "Bowls of fresh ingredients frame a simple question, which makes the input step feel tactile and fun. Users can speak or type what's in their kitchen.",
+        "thumbnail": "/design/projects/Recipeasy-2.png"
+      },
+      {
+        "title": "Results",
+        "content": "Matching recipes appear in a clean list, with a ruler-style slider for adjusting cooking time. Small tags and time labels make the list quick to scan.",
+        "thumbnail": "/design/projects/Recipeasy-3.png"
+      },
+      {
+        "title": "Browse",
+        "content": "A blush-toned header with search and filters sits above today's most popular dishes. The full recipe list continues below in a lighter, calmer layout.",
+        "thumbnail": "/design/projects/Recipeasy-4.png"
+      },
+      {
+        "title": "Recipe Detail",
+        "content": "A full-bleed photo leads into a rounded content sheet with a bold serif title. Ingredients and instructions sit in simple tabs, so the page stays easy to follow while cooking.",
+        "thumbnail": "/design/projects/Recipeasy-5.png"
+      },
+      {
+        "title": "Branding",
+        "content": "The app icon combines a serving cloche and a bookmark, finished in a warm coral gradient. Hand-drawn food doodles on the splash screen add a light, playful touch.",
+        "thumbnail": "/design/projects/Recipeasy-5-1.png"
+      }
+    ],
     "color": "#bfb9ac",
     "description": "Lorem ipsum dolor sit amet conseftetur adipiscing elit aliquam eget nullam pellentesque curabitur cociis eget nullam maecenas."
   },
@@ -270,6 +270,7 @@
   },
   {
     "title": "Fronted",
+    "externalLink": "http://fronted.net",
     "slug": null,
     "thumbnail": "/design/projects/Fronted.png",
     "sections": null,
