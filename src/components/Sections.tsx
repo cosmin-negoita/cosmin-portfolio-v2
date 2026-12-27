@@ -71,6 +71,20 @@ export function Projects({ open, openAbout }: {
 
         const slug = projectSlug(project);
         const artwork = <ProjectArt project={project} loading={Math.abs(offset) > 1 ? "lazy" : "eager"} />;
+
+        if (project.externalLink?.trim()) {
+          return <a
+            key={index}
+            {...card}
+            href={project.externalLink.trim()}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Open ${project.title} in a new tab`}
+          >
+            {artwork}
+          </a>;
+        }
+
         if (!slug) return <div key={index} {...card}>{artwork}</div>;
 
         return <Link

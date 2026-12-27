@@ -9,6 +9,7 @@ export type ProjectSection = {
 export type Project = {
   title: string;
   slug?: string | null;
+  externalLink?: string | null;
   thumbnail: string | null;
   sections: ProjectSection[] | null;
   color?: string;
